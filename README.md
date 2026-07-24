@@ -21,7 +21,7 @@ With built-in developer tools and flexible browsing features, you can inspect, d
 </p>
 <br>
 
-### User Help (soon)
+### User Help [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Tiarait/DevSurf)
 
 [Information about available settings in the application](https://tiarait.github.io/DevSurf-Intro/help.html)
 
